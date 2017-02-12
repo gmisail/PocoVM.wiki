@@ -8,3 +8,4 @@
 |5  | 001 | Subtracts from `b` from the `a` buffer, and outputs it to the `c` buffer.|
 |5  | 002 | Multiplies the `a` and `b` buffers, and outputs it to the `c` buffer.|
 |5  | 003 | Divides `a` by the `b` buffer, and outputs it to the `c` buffer.|
+|6  | {value} | Adds the `a` and `b` buffers, and outputs it to the `c` buffer.|
