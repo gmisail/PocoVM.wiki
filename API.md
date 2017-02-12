@@ -8,4 +8,7 @@
 |5  | 001 | Subtracts from `b` from the `a` buffer, and outputs it to the `c` buffer.|
 |5  | 002 | Multiplies the `a` and `b` buffers, and outputs it to the `c` buffer.|
 |5  | 003 | Divides `a` by the `b` buffer, and outputs it to the `c` buffer.|
-|6  | {value} | Adds the `a` and `b` buffers, and outputs it to the `c` buffer.|
+|6  | {value} 0 | Sets {value} to the name of the function, and begins the function 'polling'. Everything between this and its sister 6x{value}1 call will be included in the function. |
+|6  | {value}1 | Ends the function polling. |
+|6  | {value}2 | Calls the function located in {value} |
+|7  | {value}0 | Loops the function located in {value} forever. Useful for games and applications. Acts as a `game loop`|
