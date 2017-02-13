@@ -22,4 +22,5 @@
 | CLR | 0x000 |
 | PIX | 1x001 |
 | VAR {buffer} {value}| 3x{value}{buffer} |
+| docs not complete... | ... |
 
