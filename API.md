@@ -1,3 +1,5 @@
+# Pocobyte Reference
+
 | Program        | Function           | Description  |
 | ------------- |:-------------:| -----:|
 | 0     | 000 | Clears the screen |
@@ -12,3 +14,12 @@
 |6  | {value}1 | Ends the function polling. |
 |6  | {value}2 | Calls the function located in {value} |
 |7  | {value}0 | Loops the function located in {value} forever. Useful for games and applications. Acts as a `game loop`|
+
+# PASM (PocoAssembly) Reference
+
+| Keyword        | Bytecode     | 
+| ------------- |:-------------:|
+| CLR | 0x000 |
+| PIX | 1x001 |
+| VAR {buffer} {value}| 3x{value}{buffer} |
+
